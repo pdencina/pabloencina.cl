@@ -1,7 +1,7 @@
 /* Homepage: a clear path from business goal to proposal. */
 .web-home section[id], .web-home article[id] { scroll-margin-top: 100px; }
 .web-home .hero { min-height: auto; padding: 120px 24px 36px; }
-.web-home .hero-content { max-width: 1040px; }
+.web-home .hero-content { max-width: 1040px; margin-inline: auto; }
 .web-home .hero h1 { font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.08; letter-spacing: -.055em; }
 .web-home .hero .subtitle { max-width: 730px; margin: 18px auto; }
 .hero-price { display: flex; flex-direction: column; gap: 4px; margin: 18px 0; color: #a1a1aa; font-size: .85rem; }
@@ -80,3 +80,18 @@
   .alert-badge { font-size: .65rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .web-home *, .web-home *::before, .web-home *::after { animation: none !important; transition: none !important; } }
+
+/* Clientes */
+.hero-clients { font-size: .82rem; color: #71717a; margin-top: 14px; }
+.hero-clients a { color: #c4b5fd; }
+.case { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; align-items: center; border: 1px solid #a78bfa55; border-radius: 18px; padding: 24px; background: linear-gradient(140deg,#1e1930,#121214 60%); margin-bottom: 20px; }
+.case-shot img, .client-shot { width: 100%; height: auto; border-radius: 12px; border: 1px solid #303036; }
+.case-body h3 { font-size: 1.45rem; letter-spacing: -.03em; margin: 12px 0 8px; }
+.case-body p { color: #a1a1aa; font-size: .9rem; }
+.case-body ul { list-style: none; margin: 16px 0; }
+.case-body li { font-size: .85rem; color: #d4d4d8; padding: 5px 0; }
+.case-body li::before { content: '✓'; color: #a78bfa; margin-right: 10px; }
+.client-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.client-shot { margin-bottom: 16px; }
+.goal-grid .goal-ex { color: #c4b5fd; margin-top: 10px; font-weight: 600; }
+@media (max-width: 800px) { .case, .client-grid { grid-template-columns: 1fr; } .case { padding: 16px; } }
