@@ -95,3 +95,32 @@
 .client-shot { margin-bottom: 16px; }
 .goal-grid .goal-ex { color: #c4b5fd; margin-top: 10px; font-weight: 600; }
 @media (max-width: 800px) { .case, .client-grid { grid-template-columns: 1fr; } .case { padding: 16px; } }
+
+/* Testimonios */
+.quote-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.quote-card { position: relative; margin: 0; border: 1px solid #303036; border-radius: 18px; padding: 30px; background: #121214; display: flex; flex-direction: column; gap: 22px; }
+.quote-card::before { content: '“'; position: absolute; top: 6px; right: 22px; font-size: 5.5rem; line-height: 1; color: #a78bfa33; font-family: Georgia, serif; pointer-events: none; }
+.quote-card blockquote { margin: 0; color: #e4e4e7; font-size: 1.02rem; line-height: 1.65; flex: 1; }
+.quote-help { border-top: 1px solid #ffffff0f; padding-top: 16px; }
+.quote-help-label { display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: #71717a; margin-bottom: 10px; }
+.quote-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.quote-tags li { font-size: .75rem; padding: 5px 11px; border-radius: 999px; border: 1px solid #3f3f46; color: #d4d4d8; }
+.quote-tags .tag-idea { border-color: #f5b94a55; background: #f5b94a12; color: #f5c56a; }
+.quote-tags .tag-infra { border-color: #a78bfa55; background: #a78bfa14; color: #c4b5fd; }
+.quote-card figcaption { display: flex; align-items: center; gap: 12px; }
+.quote-avatar { width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(140deg,#7c3aed,#2563eb); color: #fff; font-weight: 700; font-size: .8rem; letter-spacing: .04em; }
+.quote-card figcaption strong { display: block; color: #fafafa; font-size: .92rem; }
+.quote-card figcaption a { color: #a1a1aa; font-size: .82rem; }
+.quote-card figcaption a:hover { color: #c4b5fd; }
+/* Borrador: sin comentario real del cliente todavía */
+.quote-card.is-pending { border-style: dashed; border-color: #f5b94a66; }
+.quote-card.is-pending blockquote { color: #71717a; font-style: italic; }
+.quote-pending { align-self: flex-start; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: #f5c56a; background: #f5b94a12; border: 1px solid #f5b94a44; padding: 4px 10px; border-radius: 6px; }
+.quote-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 800px) { .quote-grid { grid-template-columns: 1fr; } .quote-card { padding: 22px; } }
+/* En la web publicada solo se ven los testimonios aprobados (sin "is-pending").
+   Si ninguno está aprobado, la sección y su separador no se muestran.
+   Para revisar los borradores: abre la portada con ?borradores al final de la dirección. */
+html:not(.ver-borradores) .quote-card.is-pending { display: none; }
+html:not(.ver-borradores) #testimonios:not(:has(.quote-card:not(.is-pending))),
+html:not(.ver-borradores) #testimonios:not(:has(.quote-card:not(.is-pending))) + hr { display: none; }
