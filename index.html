@@ -243,7 +243,6 @@
 }
   </script>
   <script src="js/track.js" defer></script>
-  <script>if (/[?&]borradores\b/.test(location.search)) document.documentElement.classList.add('ver-borradores');</script>
 </head>
 <body class="web-home">
 
@@ -373,190 +372,175 @@
 
     <hr class="divider">
 
-    <!-- Testimonios
-         Cada comentario debe ser real, con las palabras del cliente y su permiso para publicarlo.
-         Los textos actuales son BORRADORES redactados para que cada cliente los revise, corrija y apruebe.
-         No publicar una tarjeta hasta tener el OK del cliente. Al aprobarse: ajusta el texto, pon nombre y cargo,
-         quita la clase "is-pending" y el aviso <span class="quote-pending">.
-         Las tarjetas con "is-pending" NO se ven en la web publicada; para revisarlas abre index.html?borradores
-         Las etiquetas de "Lo que resolví" son por confirmar: deja solo lo que hiciste para ese cliente. -->
+    <!-- Lo que resolví en cada proyecto
+         Notas escritas en la voz de Pablo, solo con hechos que él confirmó o que ya dice la web.
+         No son citas de clientes. Si un cliente aprueba un comentario con sus palabras, agrégalo dentro de su tarjeta como
+         <blockquote class="note-quote">«...»<cite>Nombre, cargo</cite></blockquote>, con su permiso. -->
     <section class="section" id="testimonios" aria-labelledby="testimonios-titulo">
       <div class="section-header">
-        <span class="section-tag">Lo que dicen</span>
+        <span class="section-tag">Proyecto por proyecto</span>
         <h2 class="section-heading" id="testimonios-titulo">No solo entrego la web: dejo todo conectado</h2>
-        <p class="section-desc">Ideas para el negocio, servidor, dominio, correos con su nombre. Esto es lo que cuentan los clientes.</p>
+        <p class="section-desc">Lo que propuse y lo que dejé funcionando en cada proyecto. Puedes entrar a cada uno y revisarlo.</p>
       </div>
 
       <div class="quote-grid">
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Pasamos de Andamios Caracas a Andamios Framax y nos preocupaba que los clientes de siempre se perdieran. Pablo propuso avisar el cambio apenas se entra al sitio y dejó el dominio antiguo redirigiendo al nuevo, así nadie quedó en la dirección vieja. Además, ahora las cotizaciones nos llegan directo por WhatsApp.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>Andamios Framax</h3>
+            <a href="https://www.andamiosframax.com/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Cambiaron de nombre después de años como Andamios Caracas. Propuse avisar el cambio apenas se entra al sitio y dejé el dominio antiguo redirigiendo al nuevo, para que ningún cliente se quedara en la dirección vieja. Las cotizaciones llegan directo por WhatsApp.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
               <li class="tag-idea">Idea: aviso del cambio de marca</li>
-              <li class="tag-infra">Redirección del dominio antiguo</li>
-              <li class="tag-infra">Dominio y DNS</li>
-              <li class="tag-infra">Correos corporativos</li>
+              <li class="tag-infra">Redirección de andamioscaracas.cl</li>
+              <li>Cotización por WhatsApp</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">AF</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.andamiosframax.com/" target="_blank" rel="noopener">Andamios Framax</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Necesitábamos una web que explicara bien nuestros servicios de cámaras de seguridad y que las cotizaciones llegaran rápido. Pablo nos ayudó a ordenar cómo presentar cada servicio y dejó todo publicado y conectado a WhatsApp.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>GuardianTech</h3>
+            <a href="https://www.guardiantech.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Web para una empresa que instala cámaras de seguridad. Ordené los servicios para que se entiendan a la primera y conecté la cotización con WhatsApp.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
-              <li class="tag-idea">Idea: cotización por WhatsApp</li>
-              <li class="tag-infra">Servidor y publicación</li>
-              <li class="tag-infra">Correos corporativos</li>
+              <li class="tag-idea">Idea: servicios claros para cotizar</li>
+              <li>Cotización por WhatsApp</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">GT</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.guardiantech.cl/" target="_blank" rel="noopener">GuardianTech</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Juntar los pedidos de poleras para un bautismo era un enredo de mensajes. Pablo propuso que cada familia eligiera la talla de cada persona, pagara en un solo paso y siguiera su pedido con un código. Ahora todo queda ordenado en un solo lugar.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>ARM Merch</h3>
+            <a href="https://armerch.com" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Juntar los pedidos de poleras para un bautismo era un ir y venir de mensajes. Propuse que cada familia elija la talla de cada persona, haga un pago familiar y siga su pedido con un código.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
               <li class="tag-idea">Idea: pago familiar y código de seguimiento</li>
-              <li class="tag-infra">Servidor y base de datos</li>
-              <li class="tag-infra">Correos de pedido</li>
+              <li>Talla por persona</li>
+              <li>Seguimiento del pedido</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">AM</span>
-            <span><strong>Nombre y cargo</strong><a href="https://armerch.com" target="_blank" rel="noopener">ARM Merch</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Teníamos admisiones, matrículas, asistencia y la comunicación con los apoderados repartidas en distintos lugares. Pablo construyó una plataforma que reúne todo y nos acompañó desde la idea hasta dejarla funcionando.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>AR School</h3>
+            <a href="https://app.arschoolglobal.com/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Para Fundación ARM Global construí una plataforma que reúne admisiones, matrículas, asistencia y la comunicación con los apoderados en un solo lugar.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
-              <li class="tag-idea">Idea: admisión y matrícula en un solo flujo</li>
-              <li class="tag-infra">Servidor en la nube</li>
-              <li class="tag-infra">Correos a apoderados</li>
+              <li class="tag-idea">Idea: todo el colegio en una plataforma</li>
+              <li>Admisiones y matrícula</li>
+              <li>Asistencia</li>
+              <li>Apoderados</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">AR</span>
-            <span><strong>Nombre y cargo</strong><a href="https://app.arschoolglobal.com/" target="_blank" rel="noopener">AR School</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Queríamos que nos encontraran cuando alguien busca pintores en internet y que los pedidos de presupuesto nos llegaran directo. Pablo armó el sitio pensando en esas búsquedas locales y dejó listo el camino para que nos pidan presupuesto desde el sitio.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>ExpertosPintura.cl</h3>
+            <a href="https://www.expertospintura.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Sitio para una empresa de pintura, pensado para aparecer cuando alguien busca pintores en su zona y para recibir pedidos de presupuesto.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
               <li class="tag-idea">Idea: aparecer en búsquedas locales</li>
-              <li class="tag-infra">Dominio y DNS</li>
-              <li class="tag-infra">Correos corporativos</li>
+              <li>Pedidos de presupuesto</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">EP</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.expertospintura.cl/" target="_blank" rel="noopener">ExpertosPintura.cl</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«En seguridad privada la confianza lo es todo. Necesitábamos una presencia en internet que mostrara desde el primer vistazo que somos una empresa certificada OS-10. Pablo nos ayudó a presentar la certificación y los servicios de forma clara.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>TorreSecurity.cl</h3>
+            <a href="https://www.torresecurity.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Presencia digital para una empresa de seguridad privada certificada OS-10, un rubro donde lo primero que hay que transmitir es confianza.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
-              <li class="tag-idea">Idea: destacar la certificación OS-10</li>
-              <li class="tag-infra">Servidor y publicación</li>
-              <li class="tag-infra">Correos corporativos</li>
+              <li class="tag-idea">Idea: poner la confianza primero</li>
+              <li>Certificación OS-10</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">TS</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.torresecurity.cl/" target="_blank" rel="noopener">TorreSecurity.cl</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Queríamos que las personas pudieran reservar su hora en línea, sin tener que coordinar cada cita por mensaje. Pablo desarrolló el sistema de reservas y agendamiento de principio a fin y lo conectó con WhatsApp.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>Re-Booking.cl</h3>
+            <a href="https://www.re-booking.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Sistema de reservas y agendamiento en línea para negocios con horarios, como peluquerías, barberías y clínicas. Lo construí de principio a fin y lo integré con WhatsApp.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
-              <li class="tag-idea">Idea: agenda en línea por horario</li>
-              <li class="tag-infra">Integración con WhatsApp</li>
-              <li class="tag-infra">Servidor y base de datos</li>
+              <li class="tag-idea">Idea: reservar sin coordinar por mensaje</li>
+              <li class="tag-infra">WhatsApp API</li>
+              <li class="tag-infra">Node.js y PostgreSQL</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">RB</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.re-booking.cl/" target="_blank" rel="noopener">Re-Booking.cl</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Necesitábamos ordenar las ventas y el inventario de varias sucursales en un solo sistema. Con VentaFlow tenemos punto de venta, inventario por sucursal y permisos para cada persona del equipo, con WhatsApp integrado.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>VentaFlow.cl</h3>
+            <a href="https://www.ventaflow.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Sistema de gestión comercial para pymes: punto de venta, inventario en varias sucursales, más de 60 permisos por rol y WhatsApp integrado.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
-              <li class="tag-idea">Idea: permisos por rol para cada persona</li>
-              <li class="tag-infra">Servidor en AWS</li>
-              <li class="tag-infra">Base de datos</li>
-              <li class="tag-infra">Integración con WhatsApp</li>
+              <li class="tag-idea">Idea: permisos por rol</li>
+              <li class="tag-infra">AWS</li>
+              <li class="tag-infra">PostgreSQL</li>
+              <li class="tag-infra">WhatsApp integrado</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">VF</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.ventaflow.cl/" target="_blank" rel="noopener">VentaFlow.cl</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Llevar la asistencia, las evaluaciones y las cobranzas en planillas separadas nos quitaba mucho tiempo. Con Kiva360 todo queda en un solo lugar y las familias tienen su propio portal.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>Kiva360.cl</h3>
+            <a href="https://www.kiva360.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Gestión para jardines y colegios: asistencia, evaluaciones, cobranzas y un portal para las familias.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
               <li class="tag-idea">Idea: portal para las familias</li>
-              <li class="tag-infra">Servidor y base de datos</li>
+              <li class="tag-infra">Next.js y PostgreSQL</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">K3</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.kiva360.cl/" target="_blank" rel="noopener">Kiva360.cl</a></span>
-          </figcaption>
-        </figure>
+        </article>
 
-        <figure class="quote-card is-pending">
-          <span class="quote-pending">Borrador · falta aprobación del cliente</span>
-          <blockquote>«Queríamos centralizar las operaciones de la empresa en un solo lugar en la nube. Flexio nos permitió ordenarlas con una interfaz fácil de usar para todo el equipo.»</blockquote>
+        <article class="quote-card is-note">
+          <header class="note-head">
+            <h3>Flexio.cl</h3>
+            <a href="https://www.flexio.cl/" target="_blank" rel="noopener">Ver sitio</a>
+          </header>
+          <p class="note-text">Plataforma de gestión empresarial en la nube para centralizar las operaciones de una empresa.</p>
           <div class="quote-help">
             <span class="quote-help-label">Lo que resolví</span>
             <ul class="quote-tags">
               <li class="tag-idea">Idea: operaciones centralizadas</li>
-              <li class="tag-infra">Servidor en la nube</li>
+              <li class="tag-infra">Nube</li>
+              <li class="tag-infra">React y Node.js</li>
             </ul>
           </div>
-          <figcaption>
-            <span class="quote-avatar" aria-hidden="true">FX</span>
-            <span><strong>Nombre y cargo</strong><a href="https://www.flexio.cl/" target="_blank" rel="noopener">Flexio.cl</a></span>
-          </figcaption>
-        </figure>
+        </article>
       </div>
     </section>
 
