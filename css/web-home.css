@@ -123,3 +123,15 @@
 .note-text { color: #a1a1aa; font-size: .92rem; line-height: 1.65; margin: 0; flex: 1; }
 .note-quote { margin: 0; padding-left: 14px; border-left: 2px solid #a78bfa; color: #e4e4e7; font-size: .95rem; line-height: 1.6; }
 .note-quote cite { display: block; margin-top: 8px; color: #71717a; font-size: .8rem; font-style: normal; }
+
+/* Rubros */
+.rubro-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.rubro-card { border: 1px solid #303036; border-radius: 16px; padding: 26px; background: #121214; display: flex; flex-direction: column; gap: 12px; transition: border-color .2s; }
+.rubro-card:hover { border-color: #a78bfa88; }
+.rubro-icon { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 12px; background: #a78bfa14; border: 1px solid #a78bfa33; font-size: 1.4rem; }
+.rubro-card h3 { font-size: 1.15rem; color: #fafafa; letter-spacing: -.02em; margin: 0; }
+.rubro-card p { color: #a1a1aa; font-size: .88rem; line-height: 1.6; margin: 0; flex: 1; }
+.rubro-more { text-align: center; margin-top: 28px; color: #a1a1aa; font-size: .92rem; }
+.rubro-more a { color: #c4b5fd; }
+@media (max-width: 900px) { .rubro-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) { .rubro-grid { grid-template-columns: 1fr; } .rubro-card { padding: 22px; } }
