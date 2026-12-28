@@ -4,9 +4,6 @@
 .web-home .hero-content { max-width: 1040px; margin-inline: auto; }
 .web-home .hero h1 { font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.08; letter-spacing: -.055em; }
 .web-home .hero .subtitle { max-width: 730px; margin: 18px auto; }
-.hero-price { display: flex; flex-direction: column; gap: 4px; margin: 18px 0; color: #a1a1aa; font-size: .85rem; }
-.hero-price strong { color: #fff; font-size: 2.4rem; letter-spacing: -.04em; }
-.hero-price small { font-size: .8rem; color: #a1a1aa; letter-spacing: 0; }
 .web-preview { margin: 58px auto 0; max-width: 850px; text-align: left; border: 1px solid #3f3f46; border-radius: 20px; overflow: hidden; box-shadow: 0 24px 90px #0006; }
 .preview-bar { padding: 12px 20px; background: #18181b; color: #a1a1aa; font-size: .7rem; display: flex; justify-content: space-between; gap: 14px; }
 .preview-bar > span:first-child { letter-spacing: 4px; color: #737373; white-space: nowrap; }
@@ -135,3 +132,14 @@
 .rubro-more a { color: #c4b5fd; }
 @media (max-width: 900px) { .rubro-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 600px) { .rubro-grid { grid-template-columns: 1fr; } .rubro-card { padding: 22px; } }
+
+/* Servicios integrales y experiencia */
+.tech-chips { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 28px; padding: 0; }
+.tech-chips li { font-size: .78rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; border: 1px solid #a78bfa55; background: #a78bfa14; color: #c4b5fd; }
+.area-grid > * { display: flex; flex-direction: column; gap: 14px; }
+.area-grid strong { margin: 0; }
+.area-grid p { flex: 1; }
+.area-link { color: #c4b5fd; font-size: .88rem; font-weight: 600; }
+.exp-list { list-style: none; margin: 18px 0 0; padding: 0; }
+.exp-list li { border-top: 1px solid #ffffff0c; padding: 10px 0; font-size: .86rem; color: #d4d4d8; }
+.exp-list a { color: #c4b5fd; }
