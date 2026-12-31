@@ -1,0 +1,22 @@
+/* Encabezado y marca comunes a las paginas interiores (mismo diseno que la portada). */
+.barra { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,.97); border-bottom: 1px solid #dde2ea; font-family: 'IBM Plex Sans', system-ui, sans-serif; line-height: 1.6; }
+.barra .ancho { width: min(1120px, 100% - 40px); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+.marca, .marca:hover { display: inline-block; text-decoration: none; color: #0f2140; font-weight: 700; font-size: 1.2rem; line-height: 1.25; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+.marca span { display: block; font-weight: 500; font-size: .8rem; color: #5b6780; }
+.barra .menu { display: flex; align-items: center; gap: 26px; list-style: none; margin: 0; padding: 0; }
+.barra .menu li { margin: 0; }
+.barra .menu a { text-decoration: none; color: #0f2140; font-size: .95rem; font-weight: 500; }
+.barra .menu a:hover, .barra .menu a[aria-current="page"]:not(.boton) { color: #a8491a; text-decoration: none; }
+.barra .menu a.boton { display: inline-block; background: #a8491a; border-radius: 8px; color: #fff; font-weight: 600; padding: 9px 18px; }
+.barra .menu a.boton:hover { background: #873a13; color: #fff; }
+.abrir { display: none; background: none; border: 1px solid #dde2ea; border-radius: 8px; padding: 8px 14px; font: inherit; color: #0f2140; cursor: pointer; }
+.barra a:focus-visible, .abrir:focus-visible { outline: 3px solid #a8491a; outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .abrir { display: block; }
+  .barra nav { display: contents; }
+  .barra .menu { display: none; position: absolute; top: 72px; left: 0; right: 0; background: #fff; border-bottom: 1px solid #dde2ea; flex-direction: column; align-items: flex-start; padding: 20px; gap: 16px; }
+  .barra .menu.abierto { display: flex; }
+}
+
+@media print { .barra { display: none; } }

@@ -26,11 +26,13 @@
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="assets/site.webmanifest">
-  <meta name="theme-color" content="#0A0A0B">
+  <meta name="theme-color" content="#ffffff">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/marco.css">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/web-home.css">
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
   <script type="application/ld+json">
   {
@@ -134,23 +136,22 @@
 <body>
 
   <!-- Navigation -->
-  <nav class="navbar" role="navigation" aria-label="Navegación principal">
-    <div class="navbar-inner">
-      <a href="index.html" class="navbar-logo" aria-label="Pablo Encina - Inicio">
-        <img src="assets/logo-horizontal-oscuro.png" alt="Pablo Encina — Desarrollador Web Full Stack" width="142" height="40">
-      </a>
-      <button class="navbar-toggle" aria-label="Abrir menú" onclick="document.querySelector('.navbar-links').classList.toggle('open')">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="navbar-links">
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="crear-pagina-web.html">Crea tu Web</a></li>
+  <header class="barra">
+  <div class="ancho">
+    <a class="marca" href="index.html">Pablo Encina<span>Software y consultoría TI</span></a>
+    <button class="abrir" type="button" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('.menu').classList.toggle('abierto'))">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" onclick="this.classList.remove('abierto')">
+        <li><a href="index.html#sistemas">Sistemas</a></li>
         <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="index.html#portafolio">Clientes</a></li>
+        <li><a href="index.html#experiencia">Quién soy</a></li>
         <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="https://wa.me/56949616038?text=Hola%20Pablo%2C%20estoy%20partiendo%20un%20emprendimiento%20y%20quiero%20cotizar%20mi%20primera%20p%C3%A1gina%20web" class="nav-cta" target="_blank" rel="noopener">Cotizar</a></li>
+        <li><a class="boton" href="https://wa.me/56949616038?text=Hola%20Pablo%2C%20quiero%20conversar%20sobre%20un%20proyecto%20para%20mi%20empresa." target="_blank" rel="noopener">Conversemos</a></li>
       </ul>
-    </div>
-  </nav>
+    </nav>
+  </div>
+</header>
 
   <!-- Hero -->
   <section class="hero">
@@ -327,7 +328,7 @@
     <footer class="footer">
       <div class="footer-content">
         <div class="footer-brand">
-          <img class="footer-logo" src="assets/logo-horizontal-oscuro.png" alt="Pablo Encina — Desarrollador Web Full Stack" width="170" height="48">
+          <a class="marca" href="index.html">Pablo Encina<span>Software y consultoría TI</span></a>
           <p>Ingeniero en Informática · Full Stack Developer</p>
           <p>Santiago, Chile</p>
         </div>
@@ -365,16 +366,6 @@
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script>
-    AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
-    gsap.from('.navbar', { opacity: 0, y: -50, duration: 0.6, delay: 0.1 });
-    gsap.from('.hero-badge', { opacity: 0, y: -20, duration: 0.7, delay: 0.2 });
-    gsap.from('.hero h1', { opacity: 0, y: 40, duration: 0.9, delay: 0.4 });
-    gsap.from('.hero .subtitle', { opacity: 0, y: 30, duration: 0.8, delay: 0.7 });
-    gsap.from('.hero-buttons', { opacity: 0, y: 20, duration: 0.6, delay: 1 });
-  </script>
 
 </body>
 </html>

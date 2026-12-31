@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://www.pabloencina.cl/cuanto-cuesta-una-pagina-web-en-chile.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Pablo Encina">
-<meta name="theme-color" content="#0A0A0B">
+<meta name="theme-color" content="#ffffff">
 
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_CL">
@@ -20,21 +20,25 @@
 <meta property="og:image" content="https://www.pabloencina.cl/assets/og-image.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 
-<style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/marco.css">
+  <style>
   :root{
-    --bg:#0A0A0B;
-    --surface:#131316;
-    --line:#26262B;
-    --text:#E8E8EA;
-    --muted:#9A9AA3;
-    --accent:#60A5FA;
-    --accent-soft:rgba(96,165,250,.10);
+    --bg:#ffffff;
+    --surface:#f4f6f9;
+    --line:#dde2ea;
+    --text:#3d4a63;
+    --muted:#5b6780;
+    --accent:#a8491a;
+    --accent-soft:rgba(168,73,26,.07);
     --max:68ch;
   }
   *{box-sizing:border-box}
   body{
     margin:0;background:var(--bg);color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
     font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:var(--max);margin:0 auto;padding:48px 22px 90px}
@@ -48,7 +52,7 @@
   h3{font-size:19px;margin:32px 0 8px;font-weight:600}
   p{margin:0 0 18px}
   .meta{color:var(--muted);font-size:14px;margin-bottom:34px}
-  .lead{font-size:19px;color:#C9C9D0}
+  .lead{font-size:19px;color:#3d4a63}
 
   table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15.5px}
   caption{caption-side:bottom;color:var(--muted);font-size:13.5px;text-align:left;padding-top:10px}
@@ -58,7 +62,7 @@
 
   blockquote{
     margin:26px 0;padding:16px 20px;border-left:3px solid var(--accent);
-    background:var(--accent-soft);color:#D6D6DC;border-radius:0 6px 6px 0;
+    background:var(--accent-soft);color:#3d4a63;border-radius:0 6px 6px 0;
   }
   blockquote p{margin:0}
 
@@ -72,13 +76,15 @@
   .cta h2{margin-top:0}
   .btn{
     display:inline-block;margin-top:6px;padding:14px 24px;border-radius:8px;
-    background:var(--accent);color:#0A0A0B;font-weight:650;text-decoration:none;
+    background:var(--accent);color:#ffffff;font-weight:650;text-decoration:none;
   }
   .btn:hover{text-decoration:none;filter:brightness(1.08)}
   .fine{color:var(--muted);font-size:14px;margin:14px 0 0}
 
   hr{border:0;border-top:1px solid var(--line);margin:44px 0}
   @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  h1,h2,h3{color:#0f2140}
+  @media (max-width:640px){table{font-size:13.5px}th,td{padding:10px 4px;overflow-wrap:anywhere}td:last-child{white-space:normal}}
 </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJT28ZRC3P"></script>
@@ -91,9 +97,24 @@
   <script src="js/track.js" defer></script>
 </head>
 <body>
-<article class="wrap">
+<header class="barra">
+  <div class="ancho">
+    <a class="marca" href="index.html">Pablo Encina<span>Software y consultoría TI</span></a>
+    <button class="abrir" type="button" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.querySelector('.menu').classList.toggle('abierto'))">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" onclick="this.classList.remove('abierto')">
+        <li><a href="index.html#sistemas">Sistemas</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="index.html#portafolio">Clientes</a></li>
+        <li><a href="index.html#experiencia">Quién soy</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a class="boton" href="https://wa.me/56949616038?text=Hola%20Pablo%2C%20quiero%20conversar%20sobre%20un%20proyecto%20para%20mi%20empresa." target="_blank" rel="noopener">Conversemos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-  <a class="back" href="/">← Volver al inicio</a>
+<article class="wrap">
 
   <h1>¿Cuánto cuesta una página web en Chile?</h1>
 
